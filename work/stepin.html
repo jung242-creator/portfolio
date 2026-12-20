@@ -1,27 +1,176 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>STEP-IN, AI 자율주행 택시 탑승 튜토리얼 · 김민정 포트폴리오</title>
-<meta name="description" content="김민정 서비스 기획 포트폴리오">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/style.css">
-</head>
-<body>
-<main>
-  <div class="case-body">
-    <img src="../img/stepin/p00.webp" width="1920" height="1600" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (1/10)">
-    <img src="../img/stepin/p01.webp" width="1920" height="1600" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (2/10)" loading="lazy">
-    <img src="../img/stepin/p02.webp" width="1920" height="1600" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (3/10)" loading="lazy">
-    <img src="../img/stepin/p03.webp" width="1920" height="1600" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (4/10)" loading="lazy">
-    <img src="../img/stepin/p04.webp" width="1920" height="1600" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (5/10)" loading="lazy">
-    <img src="../img/stepin/p05.webp" width="1920" height="1600" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (6/10)" loading="lazy">
-    <img src="../img/stepin/p06.webp" width="1920" height="1600" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (7/10)" loading="lazy">
-    <img src="../img/stepin/p07.webp" width="1920" height="1600" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (8/10)" loading="lazy">
-    <img src="../img/stepin/p08.webp" width="1920" height="1600" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (9/10)" loading="lazy">
-    <img src="../img/stepin/p09.webp" width="1920" height="1794" alt="STEP-IN, AI 자율주행 택시 탑승 튜토리얼 케이스 스터디 (10/10)" loading="lazy">
-  </div>
-</main>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>STEP-IN 자율주행 택시 탑승 안내 · 김민정</title>
+    <meta name="description" content="처음 로보택시를 타는 승객이 언제 무엇을 해야 하는지 알려주는 튜토리얼을 제안했습니다. 승객의 감정이 달라지는 순간을 사용자 여정에 표시하고, 탑승 경험에 따라 안내의 시점과 분량을 정했습니다.">
+    <link rel="preload" href="../assets/fonts/noto-kr.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../assets/style.css?v=20261221">
+    <script src="../assets/viewer.js" defer></script>
+  </head>
+  <body class="stepin-case" id="top">
+    <a class="skip" href="#main">본문으로 바로 가기</a>
+    <header class="site-head">
+      <div class="wrap bar">
+        <a class="brand" href="../index.html">김민정 <span lang="en">Service Planner</span></a>
+        <a href="../index.html#projects" class="back"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+      </div>
+    </header>
+    <main id="main">
+      <header class="wrap feature lead">
+        <div class="cover">
+          <span class="visual stepin"><img src="../assets/stepin.png" width="2041" height="1600" alt="" fetchpriority="high"></span>
+        </div>
+        <div class="summary">
+          <p class="kicker">이화여대 디자인대학원&ensp;/&ensp;2025년 2학기 · 2인 연구</p>
+          <h1>STEP-IN<br>자율주행 택시 탑승 안내</h1>
+          <div class="synopsis">
+            <p>처음 로보택시를 타는 승객이 언제 무엇을 해야 하는지 알려주는 튜토리얼을 제안했습니다.</p>
+            <p>승객의 감정이 달라지는 순간을 사용자 여정에 표시하고, 탑승 경험에 따라 안내의 시점과 분량을 정했습니다.</p>
+          </div>
+          <div class="metric">
+            <strong>탑승 경험 연구와 프로토타입 설계</strong><small>사용자 여정 · 시나리오 리서치 · 서비스 설계 · UI 협업</small>
+          </div>
+        </div>
+      </header>
+      <section class="chapter">
+        <div class="wrap">
+          <div class="rule"><h2>연구 배경</h2></div>
+          <div class="part">
+            <div class="split text-first">
+              <h3 class="question">기사님이 없는 택시에서<br><em>언제 내려도 될까?</em></h3>
+              <div class="prose">
+                <p>호출한 차를 찾고, 출발을 기다리고, 목적지에서 문을 여는 과정에서 승객은 여러 번 판단을 내려야 합니다. 운전자에게 물어볼 수 없는 상황에서 어떤 안내가 필요할지 살폈습니다.</p>
+                <p>해외 로보택시의 이용 영상과 후기를 검토한 뒤, 탑승 상황을 재현한 몰입형 시뮬레이션과 인터뷰를 진행했습니다. 참여자 네 명의 반응을 호출부터 하차까지 한 여정에 겹쳐 봤습니다.</p>
+              </div>
+            </div>
+          </div>
+          <div class="part">
+            <div class="split art-first center">
+              <figure class="art">
+                <span class="visual journey"><img src="../assets/journey.png" width="1450" height="873" alt="연구 참여자 네 명의 호출, 탑승, 주행, 하차 과정별 감정 변화" loading="lazy" decoding="async"></span>
+                <figcaption>참여자 4명의 탑승 여정과 감정 변화&nbsp; · &nbsp;팀 연구 자료</figcaption>
+              </figure>
+              <div class="copy">
+                <h3>출발 직전, 경로가 바뀔 때, 하차 직전</h3>
+                <p>참여자들은 대체로 주행이 안정적이라고 느꼈습니다. 불안이 커진 순간은 차가 언제 출발할지, 왜 경로를 바꾸는지, 문을 열어도 되는지 알기 어려울 때였습니다.</p>
+                <p>7점 척도로 물어본 신뢰도 문항에서도 차량의 주행 능력에 비해 판단 이유를 이해할 수 있는지, 충분히 알려줬는지에 대한 평가가 낮았습니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="chapter">
+        <div class="wrap">
+          <div class="rule"><h2>안내 기준 설계</h2></div>
+          <div class="part">
+            <div class="split text-first">
+              <div class="copy">
+                <h3>같은 안내를 매번 다 보여줘야 할까?</h3>
+                <p>처음에는 내리는 절차를 그림과 함께 익히고, 같은 절차를 경험한 뒤에는 핵심만 확인할 수 있도록 했습니다. 탑승 횟수를 숙련도의 기준으로 삼아 세 가지 방식을 제안했습니다.</p>
+              </div>
+              <table class="guidance">
+                <thead><tr><th scope="col">탑승 횟수</th><th scope="col">학습 안내</th><th scope="col">안전 안내</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">첫 탑승</th><td>그림과 함께 전체 안내</td><td>항상 표시</td></tr>
+                  <tr><th scope="row">2~3회</th><td>요약 카드로 안내</td><td>항상 표시</td></tr>
+                  <tr><th scope="row">4회 이상</th><td>기본 노출 생략</td><td>항상 표시</td></tr>
+              </tbody></table>
+            </div>
+          </div>
+          <div class="part">
+            <div class="group">
+              <div class="copy">
+                <h3>좁은 골목에 도착했을 때</h3>
+                <p>첫 탑승자에게는 차와 인도의 위치를 그림으로 보여주고, 두세 번째 탑승자에게는 주의할 점을 짧은 카드로 전달합니다. 두 화면 모두 하차할 수 있는 구간을 어떻게 확인하는지 설명합니다.</p>
+              </div>
+              <div class="split panels guides">
+                <figure class="panel ">
+                  <span class="visual guide-full"><img src="../assets/guide-full.png" width="880" height="756" alt="첫 탑승" loading="lazy" decoding="async"></span>
+                  <figcaption><strong>첫 탑승</strong><p>차량 옆에서 하차할 수 있는 구간을 그림으로 안내</p></figcaption>
+                </figure>
+                <figure class="panel ">
+                  <span class="visual guide-short"><img src="../assets/guide-short.png" width="880" height="438" alt="2~3회 탑승" loading="lazy" decoding="async"></span>
+                  <figcaption><strong>2~3회 탑승</strong><p>같은 내용을 짧은 문장으로 요약해 표시</p></figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="chapter">
+        <div class="wrap">
+          <div class="rule"><h2>탑승부터 하차까지</h2></div>
+          <div class="part">
+            <div class="split even center">
+              <div class="copy">
+                <h3>탑승 후에는 어디를 봐야 할까?</h3>
+                <p>차량을 확인하고 탑승을 시작할 때까지는 휴대폰으로 안내합니다. 차에 탄 뒤에는 휴대폰에 좌석 앞 스크린을 보라는 메시지를 띄워 다음 행동과 화면의 위치를 함께 알려줍니다.</p>
+                <p>차량 안에서는 목적지와 문 닫힘 상태를 확인하고 승객이 직접 주행을 시작하는 흐름으로 연결했습니다.</p>
+              </div>
+              <figure class="phones">
+                <div class="handoff">
+                  <span class="visual boarding"><img src="../assets/boarding.png" width="120" height="260" alt="차량 확인과 탑승 준비 화면" loading="lazy" decoding="async"></span>
+                  <span aria-hidden="true">→</span>
+                  <span class="visual seat"><img src="../assets/seat.png" width="129" height="278" alt="좌석 앞 차량 화면으로 시선을 옮기는 안내" loading="lazy" decoding="async"></span>
+                </div>
+                <figcaption>STEP-IN 모바일 시안&nbsp; · &nbsp;탑승 준비에서 차량 화면 안내까지</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="part">
+            <div class="group">
+              <div class="copy">
+                <h3>지금 차가 하는 일과 승객이 할 일을 구분했습니다</h3>
+                <p>주행 중에는 차량이 속도를 조절하는 이유를, 하차할 때는 문을 열 수 있는 조건을 알려줍니다. 목적지에 가까워지면 하차 준비와 짐 확인을 미리 안내하도록 했습니다.</p>
+              </div>
+              <div class="trio stages">
+                <figure class="panel ">
+                  <span class="visual door-lock"><img src="../assets/door-lock.png" width="770" height="675" alt="승차 직후" loading="lazy" decoding="async"></span>
+                  <figcaption><strong>승차 직후</strong><p>자동으로 문이 잠긴다는 사실을 출발 전에 설명합니다.</p></figcaption>
+                </figure>
+                <figure class="panel ">
+                  <span class="visual traffic"><img src="../assets/traffic.png" width="770" height="675" alt="주행 중" loading="lazy" decoding="async"></span>
+                  <figcaption><strong>주행 중</strong><p>주변 물체를 감지했을 때 차가 속도를 조절하는 이유를 알려줍니다.</p></figcaption>
+                </figure>
+                <figure class="panel ">
+                  <span class="visual arrival"><img src="../assets/arrival.png" width="770" height="675" alt="하차 직전" loading="lazy" decoding="async"></span>
+                  <figcaption><strong>하차 직전</strong><p>보행자나 오토바이가 접근하면 문이 열리지 않는 이유와 하차 가능 시점을 안내합니다.</p></figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="chapter">
+        <div class="wrap">
+          <div class="rule"><h2>담당 범위와 회고</h2><span>2인 팀 연구</span></div>
+          <div class="part">
+            <div class="split split-list">
+              <h3>연구 결과를 화면에 적용한 과정</h3>
+              <dl class="specs">
+                <div><dt>사용자 여정과 리서치</dt><dd>호출부터 하차까지 사용자 여정을 정리하고, 승객의 입장에서 탑승 상황을 경험하는 몰입형 시나리오를 조사했습니다.</dd></div>
+                <div><dt>서비스 설계</dt><dd>탑승 횟수와 정보의 중요도를 기준으로 필수 안전 안내, 단계별 학습 안내, 상시 주행 정보, 요청할 때만 보는 정보를 구분했습니다.</dd></div>
+                <div><dt>공동 작업</dt><dd>팀원과 함께 사용자 반응을 분석하고 모바일과 차량용 화면을 디자인해, 상황별 안내가 어떻게 이어지는지 프로토타입으로 표현했습니다.</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div class="part">
+            <div class="closing">
+              <p class="kicker">연구의 한계와 다음 질문</p>
+              <h3>안내를 줄여도 되는 시점은 더 확인해야 합니다.</h3>
+              <p>네 명의 시뮬레이션에서 불안이 커지는 순간을 찾았지만, 실제 운행 환경에서 튜토리얼의 효과는 검증하지 못했습니다. 다음에는 네 번째 탑승부터 설명을 줄여도 승객이 하차 시점을 판단할 수 있는지 확인하고 싶습니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-foot">
+      <div class="wrap bar">
+        <a href="../index.html#projects" class="back"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+        <a class="to-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
 </html>

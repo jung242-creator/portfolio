@@ -1,67 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>김민정 · 서비스 기획 포트폴리오</title>
-<meta name="description" content="김민정 서비스 기획 포트폴리오">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css">
-</head>
-<body>
-<main class="wrap">
-  <header class="intro">
-    <p class="eyebrow">Service Planner Portfolio</p>
-    <h1>정책부터 화면까지,<br>운영되는 서비스를 설계합니다.</h1>
-    <p>김민정 · 디자이너로 시작해 서비스 정책과 운영 기획까지 맡아온 11년. 구조를 파악하고, 개선하고, 문제없이 출시하는 일을 합니다.</p>
-  </header>
-  <ul class="gallery">
-    <li>
-      <a class="card" href="work/ebook.html">
-        <div class="thumb"><img src="img/thumb/ebook.webp" width="960" height="540" alt="" loading="lazy"></div>
-        <div class="body">
-          <div class="meta"><span class="num">Case 01</span><span>메가공무원 × FLEXCIL</span><span class="badge live">출시 · 운영</span></div>
-          <h2>e-교재 플랫폼 구축과 운영 정책 설계</h2>
-          <p>실패 사례만 남아 있던 공무원 수험 시장에서, 서비스 정책부터 UX 구조까지 총괄해 론칭하고 운영한 e-교재 플랫폼 구축기</p>
-          <ul class="chips"><li>운영 정책</li><li>서비스 구축</li><li>화면 설계</li></ul>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>김민정 · 서비스 기획 포트폴리오</title>
+    <meta name="description" content="웹디자이너로 일하며 서비스 기획과 운영까지 업무 영역을 넓혀온 김민정의 프로젝트와 경력입니다.">
+    <link rel="preload" href="assets/fonts/noto-kr.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/style.css?v=20261221">
+  </head>
+  <body class="home" id="top">
+    <a class="skip" href="#main">본문으로 바로 가기</a>
+    <header class="site-head">
+      <div class="wrap bar">
+        <a class="brand" href="#top">김민정 <span lang="en">Service Planner</span></a>
+        <nav aria-label="주요 섹션"><a href="#projects">프로젝트</a><a href="#skills">핵심 역량</a><a href="#career">경력·학력</a></nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap intro">
+        <h1>정책부터 화면까지,<br>서비스의 흐름을 <br class="narrow"><em>설계</em>합니다<em>.</em></h1>
+        <p>방송작가로 일하며 정보를 조사하고<br>정리하는 경험을 쌓았습니다. <br class="wide">이후 11년간<br>웹디자이너로 일하며 서비스 기획과 운영까지<br>업무 영역을 넓혀왔습니다.</p>
+      </section>
+      <section class="wrap projects" id="projects">
+        <div class="rule"><h2>주요 프로젝트</h2><span lang="en">Selected work</span></div>
+        <a class="feature" href="work/ebook.html">
+          <div class="cover">
+            <span class="visual ebook"><img src="assets/ebook.png" width="1965" height="1600" alt="" fetchpriority="high"></span>
+          </div>
+          <div class="summary">
+            <p class="kicker">메가공무원 × FLEXCIL&ensp;/&ensp;PL · 출시 및 운영</p>
+            <h3>e-교재 플랫폼 구축과<br>운영 정책 설계</h3>
+            <div class="synopsis">
+              <p>기존 기획안을 바탕으로 쇄별 파일 관리 기준을 세우고 플렉슬과 필기 앱 연동 방식을 조율했습니다.</p>
+            </div>
+            <div class="metric">
+              <strong>출시 후 5개월간 11,973권 판매</strong><small>2022.08 – 12&nbsp; · &nbsp;e-교재 매출 약 17.9억 원</small>
+            </div>
+            <span class="action">프로젝트 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <div class="gallery">
+          <a class="project" href="work/scon.html">
+            <div class="cover">
+              <span class="visual scon"><img src="assets/scon.png" width="2101" height="1600" alt="" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="teaser">
+              <small>메가공무원 × M공단기&ensp;/&ensp;설계 완료 · 미출시</small>
+              <h3>통합 스콘앱 데이터 이관 설계&nbsp;<span aria-hidden="true">↗</span></h3>
+              <p>두 앱의 필기 기록을 보존하기 위해 사용 이력에 따라 자동 이관과 수동 병합 절차를 나눴습니다.</p>
+            </div>
+          </a>
+          <a class="project" href="work/modu.html">
+            <div class="cover">
+              <span class="visual modu"><img src="assets/modu.png" width="2049" height="1600" alt="" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="teaser">
+              <small>모두소 · 모두공&ensp;/&ensp;출시</small>
+              <h3>모두시리즈 서비스 개선&nbsp;<span aria-hidden="true">↗</span></h3>
+              <p>수험생이 자주 찾는 정보를 메인에 배치하고 학생 문의를 분석해 수강 플레이어를 개선했습니다.</p>
+            </div>
+          </a>
+          <a class="project" href="work/stepin.html">
+            <div class="cover">
+              <span class="visual stepin"><img src="assets/stepin.png" width="2041" height="1600" alt="" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="teaser">
+              <small>이화여대 디자인대학원&ensp;/&ensp;팀 연구</small>
+              <h3>STEP-IN 자율주행 택시 탑승 안내&nbsp;<span aria-hidden="true">↗</span></h3>
+              <p>처음 타는 승객이 탑승 절차를 미리 익힐 수 있도록 자율주행 택시 이용 튜토리얼을 설계했습니다.</p>
+            </div>
+          </a>
         </div>
-      </a>
-    </li>
-    <li>
-      <a class="card" href="work/scon.html">
-        <div class="thumb"><img src="img/thumb/scon.webp" width="960" height="540" alt="" loading="lazy"></div>
-        <div class="body">
-          <div class="meta"><span class="num">Case 02</span><span>메가공무원 × M공단기 × FLEXCIL</span><span class="badge">설계 완료 · 미출시</span></div>
-          <h2>두 서비스를 하나로, 통합 스콘앱 설계</h2>
-          <p>서로 다른 법인이 운영하던 두 e-교재 서비스를, 사용자의 교재·이용권·필기 데이터를 잃지 않고 하나로 합치는 설계</p>
-          <ul class="chips"><li>회원 정책</li><li>데이터 이관</li><li>런칭 시나리오</li></ul>
+      </section>
+      <section class="about" id="skills">
+        <div class="wrap">
+          <h2>핵심 역량</h2>
+          <dl class="bio">
+            <div><dt>운영 정책 설계</dt><dd><p><span class="wide">새로운 쇄가 출간돼도 기존 구매자가 공부하던 파일을 다시 받을 수 있도록 신규 구매와 재다운로드 기준을 구분했습니다.</span><span class="narrow">새로운 쇄가 나와도 기존 구매자가 공부하던 파일을 다시 받을 수 있도록 신규 구매와 재다운로드 기준을 구분했습니다.</span></p></dd></div>
+            <div><dt>서비스 간 데이터 이관</dt><dd><p><span class="wide">두 서비스의 회원 상태에 따라 접근 권한을 정하고, 이관에 실패했을 때 다시 시도하거나 직접 데이터를 가져오는 절차를 설계했습니다.</span><span class="narrow">두 서비스의 회원 상태에 따라 접근 권한을 정했습니다. 이관에 실패하면 다시 시도하거나 직접 데이터를 가져올 수 있도록 절차를 설계했습니다.</span></p></dd></div>
+            <div><dt>화면 설계와 협업</dt><dd><p>디자인과 퍼블리싱 경험을 바탕으로 화면별 동작과 예외 상황을 정리해 내부 기획자와 외부 솔루션사에 전달했습니다.</p></dd></div>
+          </dl>
         </div>
-      </a>
-    </li>
-    <li>
-      <a class="card" href="work/modu.html">
-        <div class="thumb"><img src="img/thumb/modu.webp" width="960" height="540" alt="" loading="lazy"></div>
-        <div class="body">
-          <div class="meta"><span class="num">Case 03</span><span>모두소 · 모두공</span><span class="badge live">오픈 완료</span></div>
-          <h2>모두시리즈 서비스 개선</h2>
-          <p>배너가 쌓여 길어진 메인을 수험생이 먼저 찾는 정보 순서로 다시 구성하고, 오래된 수강 플레이어를 학생 의견과 외부 제약에 맞춰 다시 설계한 개선 작업</p>
-          <ul class="chips"><li>정보 구조</li><li>개선 기획</li><li>UI 개선</li></ul>
+      </section>
+      <section class="about" id="career">
+        <div class="wrap">
+          <h2>주요 경력과 학력</h2>
+          <dl class="bio">
+            <div><dt>용컴 · 넥스트스터디</dt><dd><strong>UX/UI 디자인</strong><p>수강 플레이어와 메인 화면 개선, 프로모션 템플릿 설계</p></dd></div>
+            <div><dt>메가스터디교육</dt><dd><strong>웹디자인 · 서비스 기획 겸임</strong><p>e-교재 플랫폼 PL, 제휴 필기앱 연동 및 운영</p></dd></div>
+            <div><dt>웹에이전시 노스</dt><dd><strong>웹·앱 UX/UI 디자인</strong><p>하나은행 119 앱 디자인, 현대엔지니어링 웹 접근성 PM</p></dd></div>
+            <div><dt>방송작가</dt><dd><strong>방송 프로그램 리서처</strong><p>KBS 과학카페, 생로병사의 비밀 등</p></dd></div>
+            <div><dt>이화여자대학교 디자인대학원</dt><dd><strong>UX디자인 석사과정</strong><p>자율주행 택시 탑승 경험 연구</p></dd></div>
+          </dl>
         </div>
-      </a>
-    </li>
-    <li>
-      <a class="card" href="work/stepin.html">
-        <div class="thumb"><img src="img/thumb/stepin.webp" width="960" height="540" alt="" loading="lazy"></div>
-        <div class="body">
-          <div class="meta"><span class="num">Case 04</span><span>이화여대 디자인대학원 · 팀 프로젝트</span><span class="badge">대학원 프로젝트</span></div>
-          <h2>STEP-IN, AI 자율주행 택시 탑승 튜토리얼</h2>
-          <p>한국 사용자를 위한 AI 자율주행 택시 탑승 경험을 돕는 튜토리얼 서비스 연구</p>
-          <ul class="chips"><li>UX 리서치</li><li>서비스 설계</li></ul>
-        </div>
-      </a>
-    </li>
-  </ul>
-</main>
-<footer class="site-foot"><div class="wrap">© 김민정</div></footer>
-</body>
+      </section>
+    </main>
+    <footer class="site-foot">
+      <div class="wrap bar">
+        <span>© 김민정</span>
+        <a class="to-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
 </html>

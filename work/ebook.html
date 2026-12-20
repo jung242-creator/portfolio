@@ -1,50 +1,201 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>e-교재 플랫폼 구축과 운영 정책 설계 · 김민정 포트폴리오</title>
-<meta name="description" content="김민정 서비스 기획 포트폴리오">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/style.css">
-</head>
-<body>
-<main>
-  <div class="case-body">
-    <img src="../img/ebook/p00.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (1/11)">
-    <img src="../img/ebook/p01.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (2/11)" loading="lazy">
-    <img src="../img/ebook/p02.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (3/11)" loading="lazy">
-    <img src="../img/ebook/p03.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (4/11)" loading="lazy">
-    <img src="../img/ebook/p04.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (5/11)" loading="lazy">
-    <img src="../img/ebook/p05.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (6/11)" loading="lazy">
-    <img src="../img/ebook/p06.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (7/11)" loading="lazy">
-    <img src="../img/ebook/p07.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (8/11)" loading="lazy">
-    <img src="../img/ebook/p08.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (9/11)" loading="lazy">
-    <img src="../img/ebook/p09.webp" width="1920" height="1600" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (10/11)" loading="lazy">
-    <img src="../img/ebook/p10.webp" width="1920" height="1444" alt="e-교재 플랫폼 구축과 운영 정책 설계 케이스 스터디 (11/11)" loading="lazy">
-  </div>
-  <section class="appx">
-    <div class="wrap">
-      <p class="eyebrow">Appendix</p>
-      <h2>실제 화면설계서 발췌</h2>
-      <p class="lead">온라인서점 e-교재 기능을 취합해 직접 작성한 83페이지 기획·화면설계서(v1.0, 2023.02) 중 일부입니다. 수험생 화면부터 상담 도구와 관리자 화면까지, 서비스가 닿는 모든 접점을 한 문서로 정의했습니다.</p>
-      <ul class="chips" aria-label="문서 구성">
-        <li>사이트맵 · 사용자/관리자</li><li>운영 정책</li><li>PC 프론트 · 마이페이지/수강신청/결제</li><li>결제 취소 · CTI 상담툴</li><li>스콘 앱</li><li>기기 등록/해지</li><li>관리자 · 교재 마스터/매출 정산</li><li>온라인서점</li>
-      </ul>
-      <figure>
-        <img src="../img/ebook/spec15.webp" width="2693" height="1425" alt="화면설계서: PC 마이페이지 나의 e-교재 화면과 번호별 기능 설명" loading="lazy">
-        <figcaption><b>수험생 화면</b> 마이페이지 &gt; 나의 e-교재. PC·모바일·앱 설치 여부에 따라 'e-교재 보기'가 어떻게 동작하는지까지 정의</figcaption>
-      </figure>
-      <figure>
-        <img src="../img/ebook/spec64.webp" width="2693" height="1425" alt="화면설계서: 관리자 e-교재 마스터 목록 화면과 번호별 기능 설명" loading="lazy">
-        <figcaption><b>관리자 화면</b> e-교재 마스터. 영역·과목·판매 상태 조건 검색, 엑셀 추출, 등록·수정 흐름 정의</figcaption>
-      </figure>
-      <figure>
-        <img src="../img/ebook/spec50.webp" width="2693" height="847" alt="기기등록/해지 운영정책 AS IS, TO BE 비교" loading="lazy">
-        <figcaption><b>운영 정책 개선</b> 학습지원팀 문의로만 가능하던 기기 해지를, 앱에서 사용자가 직접 처리하도록 변경</figcaption>
-      </figure>
-    </div>
-  </section>
-</main>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>e-교재 플랫폼 구축과 운영 정책 설계 · 김민정</title>
+    <meta name="description" content="메가공무원에서 산 교재를 스콘 앱에서 읽고 필기하는 서비스입니다. 운영 실무자와 교재 등록 과정을 살피며 쇄별 관리 기준을 세웠습니다. 출시 후에는 상·하권을 나눠 등록하고 개정하는 절차까지 설계했습니다.">
+    <link rel="preload" href="../assets/fonts/noto-kr.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../assets/style.css?v=20261221">
+    <script src="../assets/viewer.js" defer></script>
+  </head>
+  <body class="ebook-case" id="top">
+    <a class="skip" href="#main">본문으로 바로 가기</a>
+    <header class="site-head">
+      <div class="wrap bar">
+        <a class="brand" href="../index.html">김민정 <span lang="en">Service Planner</span></a>
+        <a href="../index.html#projects" class="back"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+      </div>
+    </header>
+    <main id="main">
+      <header class="wrap feature lead">
+        <div class="cover">
+          <span class="visual ebook"><img src="../assets/ebook.png" width="1965" height="1600" alt="" fetchpriority="high"></span>
+        </div>
+        <div class="summary">
+          <p class="kicker">메가공무원 × FLEXCIL&ensp;/&ensp;PL · 서비스 기획 및 운영</p>
+          <h1>e-교재 플랫폼 구축과<br>운영 정책 설계</h1>
+          <div class="synopsis">
+            <p>메가공무원에서 산 교재를 스콘 앱에서 읽고 필기하는 서비스입니다.</p>
+            <p>운영 실무자와 교재 등록 과정을 살피며 쇄별 관리 기준을 세웠습니다. 출시 후에는 상·하권을 나눠 등록하고 개정하는 절차까지 설계했습니다.</p>
+          </div>
+          <div class="metric">
+            <strong>출시 후 5개월간 11,973권 판매</strong><small>2022.08 – 12&nbsp; · &nbsp;e-교재 매출 약 17.9억 원</small>
+          </div>
+        </div>
+      </header>
+      <section class="chapter">
+        <div class="wrap">
+          <div class="rule"><h2>기획 배경</h2></div>
+          <div class="part">
+            <div class="split text-first">
+              <h3 class="question">2쇄가 나오면,<br>1쇄를 산 수험생은<br><em>어떤 파일을 다시 받을까?</em></h3>
+              <div class="prose">
+                <p>다른 사업부의 전자책 매출이 저조해 공무원 수험생이 교재를 어떻게 쓰는지 살폈습니다. 커뮤니티에는 종이책을 직접 스캔하거나 유료 PDF를 찾는 글이 있었습니다.</p>
+                <p>운영 실무자를 인터뷰하고 관리자 화면에서 교재 등록 과정을 따라가 봤습니다. 종이책은 인쇄한 차수인 ‘쇄’를 구분했지만, 전자책은 누가 몇 쇄를 샀는지에 따라 파일을 제공하는 기준이 없었습니다.</p>
+                <p>1쇄를 산 수험생이 기기를 바꾼 뒤 최신 PDF만 받으면 필기하던 교재와 내용이 달라질 수 있었습니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="chapter">
+        <div class="wrap">
+          <div class="rule"><h2>출시 준비</h2><span>2022.04 – 08</span></div>
+          <div class="part">
+            <div class="split text-first">
+              <div class="copy">
+                <h3>구매한 쇄를 다시 받도록 했습니다</h3>
+                <p><span class="wide">결제 시점에 판매 중이던 쇄를 구매 이력에 남겼습니다. 기기를 바꾸거나 파일을 지워도 구매 당시의 교재를 다시 받습니다.</span><span class="narrow">결제 시점에 판매 중이던 쇄를 구매 이력에 남겼습니다. 기기를 바꾸거나 파일을 지워도 구매 당시의 교재를 다시 받을 수 있습니다.</span></p>
+                <p>새로 판매할 쇄는 하나만 지정했습니다. 이전 쇄를 갖고 있는 수험생도 새 쇄를 별도로 구매할 수 있습니다.</p>
+              </div>
+              <table class="press"><caption>현재 3쇄를 판매하는 경우</caption>
+                <thead><tr><th scope="col">보유 교재</th><th scope="col">다시 받기</th><th scope="col">새로 구매</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">1쇄</th><td>1쇄</td><td>3쇄</td></tr>
+                  <tr><th scope="row">2쇄</th><td>2쇄</td><td>3쇄</td></tr>
+                  <tr><th scope="row">없음</th><td>해당 없음</td><td>3쇄</td></tr>
+              </tbody></table>
+            </div>
+          </div>
+          <div class="part">
+            <div class="split art-first center reverse">
+              <figure class="art policies">
+                <span class="visual book-editor"><img src="../assets/book-editor.png" width="1420" height="248" alt="교재 수정 화면의 PDF 등록 항목" loading="lazy" decoding="async"></span>
+                <span class="visual button-policy"><img src="../assets/button-policy.png" width="688" height="169" alt="판매 이후 등록과 삭제를 제한한 버튼 노출 정책" loading="lazy" decoding="async"></span>
+                <figcaption>교재 수정 화면과 버튼 노출 기준&nbsp; · &nbsp;전자책 사업 기획안 33쪽</figcaption>
+              </figure>
+              <div class="group">
+                <h3>판매 이력에 따라 달라지는 관리자 기능</h3>
+                <div class="item">
+                  <h4>판매 전</h4>
+                  <p>잘못 올린 PDF를 삭제하고 다시 등록할 수 있습니다.</p>
+                </div>
+                <div class="item">
+                  <h4>한 권이라도 판매한 뒤</h4>
+                  <p>기존 구매자의 파일을 보호하기 위해 등록·삭제·저장 버튼을 숨기고 미리보기만 남겼습니다.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="chapter">
+        <div class="wrap">
+          <div class="rule"><h2>출시 후 운영</h2><span>2022.08 – 2024.12</span></div>
+          <div class="part">
+            <div class="group">
+              <div class="copy">
+                <h3><span class="wide">상·하권을 한 세트로 판매하고 파일은 따로 관리하도록 설계했습니다</span><span class="narrow">상·하권을 따로 등록하고 한 세트로 판매하도록 설계했습니다</span></h3>
+                <p>출시 당시에는 교재 한 종에 PDF 하나만 등록할 수 있었습니다. 종이책처럼 상권과 하권을 나눠 제공하기 위해 출시 때 보류했던 다중 업로드를 다시 검토했습니다.</p>
+              </div>
+              <div class="printing">
+                <div class="early"><span>출시 당시</span><strong>교재 한 종   →   PDF 1개</strong></div>
+                <div class="later"><span>운영 중 설계</span>
+                  <div class="branch">
+                    <strong>교재 한 종</strong>
+                    <ul>
+                      <li><b>1쇄</b> <span>→</span> 상권 PDF   +   하권 PDF <small>기존 구매자용</small></li>
+                      <li><b>2쇄</b> <span>→</span> 상권 PDF   +   하권 PDF <small>최종 판매 쇄</small></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="split even">
+                <div class="item">
+                  <h4>판매할 쇄는 하나만 지정</h4>
+                  <p>여러 쇄를 등록해도 판매할 쇄는 하나만 정합니다. 2쇄가 판매 중이면 구매자는 2쇄의 상권과 하권을 함께 받습니다.</p>
+                </div>
+                <div class="item">
+                  <h4>환불은 세트 단위로 처리</h4>
+                  <p>상권이나 하권만 따로 환불할 수 없습니다. 두 권 중 하나라도 내려받았다면 세트 전체를 환불할 수 없도록 정했습니다.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="part">
+            <div class="group">
+              <div class="copy">
+                <h3>하권의 내용만 바뀌었다면?</h3>
+                <p>출시 당시 관리자 화면에서는 오탈자 수정과 내용 개정을 모두 PDF 버전 추가로 처리했습니다. 기존 필기를 유지할 수 있는지, 다시 구매해야 하는지에 따라 두 경우를 구분했습니다.</p>
+              </div>
+              <table class="revisions">
+                <thead><tr><th scope="col">구분</th><th scope="col">오탈자 수정</th><th scope="col">개정판 발행</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">파일 처리</th><td><span class="wide">같은 쇄에서 하권 PDF만 교체</span><span class="narrow">하권만 교체</span></td><td>새 쇄로 등록</td></tr>
+                  <tr><th scope="row">구매</th><td><span class="wide">다시 구매할 필요 없음</span><span class="narrow">추가 결제 없음</span></td><td><span class="wide">별도로 구매한 뒤 다운로드</span><span class="narrow">별도 구매</span></td></tr>
+                  <tr><th scope="row">기존 필기</th><td>그대로 유지</td><td>새 쇄로 옮기지 않음</td></tr>
+              </tbody></table>
+              <p>오탈자는 정오표로 안내하고 상권 파일은 그대로 둡니다. 개정판이 나온 뒤에도 이전 쇄를 구매한 수험생은 원래 교재와 필기를 계속 볼 수 있습니다.</p>
+            </div>
+          </div>
+          <div class="part">
+            <div class="split split-list">
+              <div class="copy">
+                <h3>잘못 올린 파일을 지워도 될까?</h3>
+                <p>출시 때는 판매한 파일을 수정할 수 없었습니다. 분권을 설계하면서 수험생이 남긴 필기를 보호하기 위해 파일 수정과 삭제의 허용 범위를 나눴습니다.</p>
+              </div>
+              <dl class="specs">
+                <div><dt>첫 판매 전</dt><dd>잘못 올린 파일은 수정하거나 삭제하고, 빠진 파일은 추가할 수 있습니다.</dd></div>
+                <div><dt>판매 후 파일 오류</dt><dd>잘못 올린 파일을 수정할 수 있지만 삭제할 수는 없습니다.</dd></div>
+                <div><dt>하권을 두 번 등록한 경우</dt><dd>두 파일 중 어디에 필기했는지 알 수 없어 판매 후에는 중복된 하권도 남겨 둡니다.</dd></div>
+                <div><dt>다른 교재가 섞인 경우</dt><dd>상·하권 외에 다른 교재까지 포함된 세트는 판매를 중단하고 새 상품 코드로 다시 등록합니다.</dd></div>
+                <div><dt>이미 구매한 수험생</dt><dd>재구매를 원하면 필기가 사라질 수 있음을 먼저 알리고 환불과 재구매를 진행합니다. 유지 요청이 있거나 답변이 없으면 원래 파일을 남겨 둡니다.</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="chapter">
+        <div class="wrap">
+          <div class="rule"><h2>담당 범위와 회고</h2><span>2022.04 – 2024.12</span></div>
+          <div class="part">
+            <div class="split roles">
+              <div class="group">
+                <div class="copy">
+                  <h3>웹디자이너로 일하며 프로젝트 리더를 맡았습니다</h3>
+                  <p>기존 사업부의 기획안을 바탕으로 운영 정책과 화면안을 직접 작성했습니다. 플렉슬과의 제휴, 기기 등록과 필기 앱 이용권의 기본 정책은 이미 정해져 있었습니다.</p>
+                </div>
+                <div class="item">
+                  <h4>플렉슬 연동과 내부 협업</h4>
+                  <p>플렉슬과 이용권 보유 여부, 교재 열람 종료일, 접속 기기 등 연동할 항목을 협의했습니다. 메가공무원 웹사이트의 상세 화면안은 제 기획안을 바탕으로 내부 서비스기획자가 작성했습니다.</p>
+                </div>
+                <div class="item">
+                  <h4>출시 후 운영과 개선</h4>
+                  <p>2024년 12월까지 운영하며 분권과 개정 정책을 설계했습니다. 기기 두 대 제한은 유지하면서 상담 없이 앱에서 직접 등록을 해지할 수 있게 바꾸고, 이용권 연장 기능도 추가했습니다.</p>
+                </div>
+              </div>
+              <figure class="art">
+                <span class="visual bookstore"><img src="../assets/bookstore.png" width="1548" height="4096" alt="메가공무원 온라인서점의 전자교재 화면" loading="lazy" decoding="async"></span>
+                <figcaption>메가공무원 온라인서점&nbsp; · &nbsp;e-교재 화면 시안</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="part">
+            <div class="closing">
+              <p class="kicker">운영하며 배운 점</p>
+              <h3>상·하권은 따로 수정해도 환불할 때는 한 세트입니다.</h3>
+              <p>운영을 맡으면서 같은 교재도 업무에 따라 관리 단위가 달라진다는 걸 배웠습니다. 이후 정책을 정할 때는 무엇을 따로 관리하고 무엇을 함께 처리해야 하는지부터 살핍니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-foot">
+      <div class="wrap bar">
+        <a href="../index.html#projects" class="back"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+        <a class="to-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
 </html>
