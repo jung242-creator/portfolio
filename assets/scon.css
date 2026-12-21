@@ -1,0 +1,42 @@
+@font-face {
+  font-family:"Noto Sans KR"; font-weight:100 900; font-display:swap;
+  src:url("fonts/scon-kr.woff2") format("woff2");
+  unicode-range:U+AEBC,U+B05D,U+B09C,U+B17C,U+B25C,U+B2A6,U+B410,U+B454,U+B458,U+B610,U+B790,U+B985,U+BD99,U+C0D8,U+C4F8,U+C84C,U+C9D1,U+CCE4,U+CDA5,U+CE5C,U+D0AC,U+D480;
+}
+
+/* Reuse the project grid, type scale, tables and responsive timeline. */
+.scon-case :is(h3,h4) { text-wrap:balance }
+.constraints { row-gap:32px }
+.scon-case .specs>div { grid-template-columns:26% 70% }
+.scon-case .trio { column-gap:4% }
+.scon-case .trio .item { gap:9px }
+.scon-case .source { border-radius:0 }
+.scon-case .accounts th:first-child { width:30% }
+.scon-case .accounts tbody th { font-size:1rem }
+.scon-case .accounts small { font-weight:400; margin-top:3px; letter-spacing:-.025em }
+.scon-case :is(.accounts,.messages) { border-bottom:1px solid var(--line) }
+.scon-case :is(.accounts,.messages) :is(td,th) { padding-block:14px }
+.scon-case .accounts caption { padding-bottom:0 }
+.scon-case .messages th:first-child { width:23% }
+.scon-case .messages :is(th,td) { font-size:.9375rem }
+.scon-case .messages em { display:inline-block; padding-top:4px; font-weight:500 }
+.scon-case .messages+p { font-size:.9375rem }
+.notices { grid-template-columns:36% 57% }
+.partner { grid-template-columns:34% 57% }
+.partner .art { max-width:375px }
+@media (min-width:761px) and (max-width:945px) {
+  .scon-case .notices { grid-template-columns:32% 64% }
+  .scon-case .notices table :is(th,td) { font-size:.875rem }
+}
+@media (max-width:760px) {
+  .scon-case .constraints,.scon-case .trio { grid-template-columns:minmax(0,1fr); gap:20px }
+  .scon-case .trio .item { gap:6px }
+  .scon-case .specs>div { grid-template-columns:minmax(0,1fr) }
+  .scon-case .notices .art { order:1; max-width:390px }
+  .scon-case :is(.accounts,.messages) :is(th,td),.scon-case .accounts tbody th { font-size:.875rem; line-height:1.62; padding-block:12px }
+  .scon-case .accounts th:first-child { width:33% }
+  .scon-case .accounts th:nth-child(2) { width:32% }
+  .scon-case .accounts :is(thead th,small),.scon-case .messages thead th { font-size:.8125rem }
+  .scon-case .messages th:first-child { width:24% }
+  .scon-case .timeline li { grid-template-columns:33% 63% }
+}
