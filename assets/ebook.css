@@ -1,0 +1,31 @@
+@font-face {
+  font-family:"Noto Sans KR"; font-weight:100 900; font-display:swap;
+  src:url("fonts/ebook-kr.woff2") format("woff2");
+  unicode-range:U+AC14,U+ACAC,U+AE09,U+AFE8,U+B04C,U+B05D,U+B09C,U+B137,U+B429,U+B4EC,U+B838,U+C0D8,U+C5FD,U+C6C3,U+D2C8,U+D314,U+D65C;
+}
+
+/* Preserve the shared project layout and type scale. */
+.ebook-case :is(h3, h4) { text-wrap:balance }
+.terms { row-gap:var(--space) }
+.terms .item { border-top:1px solid var(--line); padding-top:18px }
+.ebook-case .printing { background:var(--soft) }
+.spec { border-radius:0; border:1px solid var(--line); background:white }
+.panel figcaption small { margin-top:8px; font-weight:400; letter-spacing:-.025em }
+
+/* Desktop and stacked mobile crops from the original pair of UI screens. */
+.examples { aspect-ratio:1600/726; background:white }
+.examples img { position:absolute; max-width:none; width:120%; left:-10%; top:-67.63% }
+@media (max-width:760px) {
+  .ebook-case .trio { grid-template-columns:minmax(0,1fr); gap:20px }
+  .terms .item { padding-top:15px }
+  .ebook-case .panels { gap:32px }
+  .examples { aspect-ratio:394/742; border-radius:0; background:none }
+  .examples img { width:243.655%; left:-20.305%; top:-33.087%; clip-path:inset(30.6875% 0 23.94% 0) }
+  .examples::after {
+    content:""; position:absolute; inset:auto 0 0; aspect-ratio:394/363;
+    background:url("../img/ebook/p09.webp") 85.8657% 56.18% / 243.655% auto no-repeat;
+  }
+}
+
+/* Exclude the start of the following slide in the expanded source. */
+.viewer img[src$="/p09.webp"] { clip-path:inset(0 0 14%) }
